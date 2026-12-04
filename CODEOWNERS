@@ -1,0 +1,5 @@
+# Why: these files become the defaults for every repository in the organization, so a
+# change here needs a review from Medal's reviewers team. Naming a team instead of
+# people means adding or removing a reviewer is one team change, not an edit in every repo.
+# GitHub does not inherit this file: it protects this repository only.
+* @medal-coachworks/reviewers
