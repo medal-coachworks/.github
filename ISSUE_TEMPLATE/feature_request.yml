@@ -1,0 +1,28 @@
+# Why these three questions: an idea alone ("add a calendar") can be built many ways.
+# The problem, the person it's for and what "done" looks like tell a reviewer or an
+# AI agent what to build and when to stop.
+name: Ask for something new
+description: Suggest a new feature or a change to how something works.
+title: "Request: "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you trying to solve?
+      description: Describe the situation, not the solution. What is hard or missing today?
+    validations:
+      required: true
+  - type: textarea
+    id: who
+    attributes:
+      label: Who is it for?
+      description: For example your customers, your staff, or you.
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: What does "done" look like?
+      description: How will you know it works? Describe what someone can do once it's finished.
+    validations:
+      required: true

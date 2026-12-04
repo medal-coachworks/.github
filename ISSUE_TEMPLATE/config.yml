@@ -1,0 +1,3 @@
+# Why: with blank issues off, every issue starts from one of the forms in this folder,
+# so none arrives without the details a reviewer or an AI agent needs to act on it.
+blank_issues_enabled: false

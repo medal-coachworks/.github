@@ -1,0 +1,42 @@
+# Why a form (.yml) and not a markdown template: a form collects each answer in its own
+# labelled field, so a reviewer or an AI agent can act on it without guessing what is missing.
+# No labels are set here: a label only applies if it already exists in the repository,
+# and these forms are shared by every repository in the organization.
+name: Report a problem
+description: Something isn't working the way it should.
+title: "Problem: "
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe what you saw. Include any error message, word for word.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to see the problem
+      description: List what you clicked or typed, in order, so we can see it too.
+      placeholder: |
+        1. Go to ...
+        2. Click ...
+        3. See ...
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Page address
+      description: The web address (URL) of the page where it happened, if there is one.
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot
+      description: Drag an image into this box. Please hide any passwords or private information first.
